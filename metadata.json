@@ -1,0 +1,6 @@
+{
+  "name": "HabitFlow – Habit Tracker",
+  "description": "A clean, beginner-friendly full-stack habit tracking application with daily check-ins, history, analytics, goals, and reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
